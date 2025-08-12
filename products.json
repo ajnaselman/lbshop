@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "category": "foundation",
+    "name": "Smooth Finish Foundation",
+    "price": 29.99,
+    "image": "https://via.placeholder.com/150",
+    "description": "Lightweight foundation for flawless skin."
+  },
+  {
+    "id": 2,
+    "category": "mascara",
+    "name": "Lash Boost Mascara",
+    "price": 19.99,
+    "image": "https://via.placeholder.com/150",
+    "description": "Volumizing mascara for stunning lashes."
+  },
+  {
+    "id": 3,
+    "category": "lipstick",
+    "name": "Velvet Matte Lipstick",
+    "price": 15.99,
+    "image": "https://via.placeholder.com/150",
+    "description": "Rich color with a matte finish."
+  }
+]

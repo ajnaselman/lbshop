@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Panel - Beauty Shop</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">LuxeBeauty</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="admin.html">Admin</a></li>
+      <li><a href="cart.html">🛒</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="admin-panel">
+  <h1>Admin Panel - Add New Product</h1>
+  <form id="product-form">
+    <label>
+      Name:
+      <input type="text" id="name" required />
+    </label>
+    <label>
+      Category:
+      <select id="category" required>
+        <option value="">Select category</option>
+        <option value="foundation">Foundation</option>
+        <option value="mascara">Mascara</option>
+        <option value="lipstick">Lipstick</option>
+      </select>
+    </label>
+    <label>
+      Price:
+      <input type="number" id="price" step="0.01" required />
+    </label>
+    <label>
+      Image URL:
+      <input type="url" id="image" required />
+    </label>
+    <label>
+      Description:
+      <textarea id="description" required></textarea>
+    </label>
+    <button type="submit">Add Product</button>
+  </form>
+
+  <div id="message"></div>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
