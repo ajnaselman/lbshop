@@ -409,7 +409,7 @@
 .article-card .read-more:hover {
   color: #f8b400;
 }
-/* Responsive Hero Section */
+/* Responsive Navbar & Hero Section */
 @media (max-width: 1024px) {
   .hero-text h1 {
     font-size: 2.2rem;
@@ -424,6 +424,33 @@
 }
 
 @media (max-width: 768px) {
+  /* Navbar stack */
+  .nav-links {
+    display: none; /* sakrijemo linkove za mobilni meni */
+    flex-direction: column;
+    gap: 1rem;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 1rem 2rem;
+    border: 1px solid #f1c0c0;
+    border-radius: 10px;
+  }
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #c5a46d;
+  }
+
   .hero {
     height: 45vh;
   }
@@ -454,6 +481,9 @@
     font-size: 0.85rem;
   }
 }
+
+
+
 
 
 
