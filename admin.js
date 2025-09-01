@@ -29,3 +29,14 @@ form.addEventListener('submit', async e => {
     message.textContent = 'Error: ' + error.message;
   }
 });
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    hamburger.classList.toggle('open');
+  });
+</script>
+
+
